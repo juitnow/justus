@@ -1,6 +1,6 @@
 {
   "name": "justus",
-  "version": "0.6.9",
+  "version": "0.6.10",
   "description": "A JavaScript validation library, with types!",
   "keywords": [
     "javascript",
@@ -65,12 +65,12 @@
     "lintfix": "plug lint fix=true"
   },
   "devDependencies": {
-    "@plugjs/cov8": "^0.7.18",
-    "@plugjs/expect5": "^0.7.18",
-    "@plugjs/oxc": "^0.1.19",
-    "@plugjs/plug": "^0.7.18",
-    "@plugjs/tsd": "^0.7.18",
-    "@plugjs/tsgo": "^0.1.6",
+    "@plugjs/cov8": "^0.7.19",
+    "@plugjs/expect5": "^0.7.19",
+    "@plugjs/oxc": "^0.1.20",
+    "@plugjs/plug": "^0.7.19",
+    "@plugjs/tsd": "^0.7.19",
+    "@plugjs/tsgo": "^0.1.7",
     "typescript": "<7"
   }
 }
